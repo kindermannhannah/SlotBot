@@ -1,9 +1,9 @@
 {
   "week_start": "2026-05-24",
-  "total_runs": 1172,
-  "successful_runs": 1165,
-  "slots_found": 9266,
-  "alerts_sent": 263,
+  "total_runs": 1173,
+  "successful_runs": 1166,
+  "slots_found": 9297,
+  "alerts_sent": 264,
   "last_known_slots": {
     "PadelCity M\u00fcnchen Tucherpark": {
       "2026-12-23": [],
@@ -55,8 +55,7 @@
         "17:00",
         "17:30",
         "18:00",
-        "18:30",
-        "19:00"
+        "18:30"
       ],
       "2027-01-05": [
         "16:30",

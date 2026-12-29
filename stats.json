@@ -1,9 +1,9 @@
 {
   "week_start": "2026-05-24",
-  "total_runs": 1189,
-  "successful_runs": 1182,
-  "slots_found": 9897,
-  "alerts_sent": 269,
+  "total_runs": 1190,
+  "successful_runs": 1183,
+  "slots_found": 9937,
+  "alerts_sent": 270,
   "last_known_slots": {
     "PadelCity M\u00fcnchen Tucherpark": {
       "2026-12-30": [],
@@ -19,9 +19,6 @@
     },
     "Sport Insel Taufkirchen": {
       "2026-12-30": [
-        "16:30",
-        "17:00",
-        "17:30",
         "18:00",
         "18:30",
         "19:00"
